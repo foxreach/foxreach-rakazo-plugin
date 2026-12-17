@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "foxreach",
+  "version": "1.0.0",
+  "description": "Run FoxReach cold email outreach from your bot: campaign results, inbox replies, leads, sequences, templates and sending accounts, through the hosted FoxReach MCP server.",
+  "author": {
+    "name": "FoxReach",
+    "email": "support@foxreach.io",
+    "url": "https://www.foxreach.io"
+  },
+  "homepage": "https://www.foxreach.io",
+  "repository": "https://github.com/foxreach/foxreach-rakazo-plugin",
+  "license": "MIT",
+  "keywords": ["cold-email", "outreach", "sales", "leads", "campaigns", "inbox", "mcp"]
+}
